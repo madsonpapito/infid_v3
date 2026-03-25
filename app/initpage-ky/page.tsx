@@ -32,7 +32,7 @@ export default function InitPage() {
 
                     <div className="flex flex-col md:flex-row items-center justify-center gap-4 mt-8">
                         <Link
-                            href="https://pay.mycheckoutt.com/019bc3ae-63ca-7242-97fd-5ca7d86778fd?ref="
+                            href="https://pay.kiwify.com/JI5Rem1"
                             className="w-full md:w-auto bg-blue-600 hover:bg-blue-700 text-white text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"
                         >
                             Get Access Now For $37
@@ -121,7 +121,7 @@ export default function InitPage() {
                     </p>
                     <div className="flex flex-col items-center gap-4">
                         <Link
-                            href="https://pay.mycheckoutt.com/019bc3ae-63ca-7242-97fd-5ca7d86778fd?ref="
+                            href="https://pay.kiwify.com/JI5Rem1"
                             className="bg-white text-blue-700 hover:bg-slate-100 text-lg font-bold py-4 px-10 rounded-xl shadow-lg transition-all transform hover:-translate-y-1 w-full md:w-auto"
                         >
                             Yes! I Want Immediate Access

@@ -1,4 +1,4 @@
-﻿"use client";
+"use client";
 
 import { useState, useEffect, useRef } from 'react';
 
@@ -158,18 +158,18 @@ export default function Upsell2Page() {
         setTimeout(() => setLoadingText("Finalizing report..."), 7000);
     };
 
-    // Inject Mundpay script AFTER results step renders (so data-mndpay-render is in DOM)
+    // Inject Kiwify upsell script AFTER results step renders
     useEffect(() => {
         if (step !== 'results') return;
 
         // Remove any previous script to force re-execution
-        const existing = document.getElementById('mundpay-u2-dynamic');
+        const existing = document.getElementById('kiwify-u2-dynamic');
         if (existing) existing.remove();
 
         const timer = setTimeout(() => {
             const script = document.createElement('script');
-            script.id = 'mundpay-u2-dynamic';
-            script.src = 'https://upsell.mundpay.com/script-v2.js';
+            script.id = 'kiwify-u2-dynamic';
+            script.src = 'https://snippets.kiwify.com/upsell/upsell.min.js';
             script.async = true;
             document.body.appendChild(script);
         }, 300);
@@ -619,7 +619,10 @@ export default function Upsell2Page() {
                                 <h2 className="text-lg font-black text-white mb-2 uppercase tracking-wide">UNLOCK FULL REPORT</h2>
                                 <p className="text-xs text-slate-400 mb-6 px-4">Instant access. 100% Anonymous.</p>
                                 <div className="w-full flex justify-center min-h-[100px] bg-white/5 rounded-lg border border-white/10 py-2">
-                                    <div data-mndpay-render="019b0d3e-2aeb-71c2-bad6-a416c3933ce1" />
+                                    <div style={{textAlign: 'center'}} id="kiwify-upsell-klNlQeQ" data-upsell-url="" data-downsell-url="/downsell-2-ky">
+                                        <button id="kiwify-upsell-trigger-klNlQeQ" style={{backgroundColor: '#27AF60', padding: '12px 16px', cursor: 'pointer', color: '#FFFFFF', fontWeight: 600, borderRadius: '4px', border: '1px solid #27AF60', fontSize: '20px'}}>VIEW FULL REPORT</button>
+                                        <div id="kiwify-upsell-cancel-trigger-klNlQeQ" style={{marginTop: '1rem', cursor: 'pointer', fontSize: '16px', textDecoration: 'underline', fontFamily: 'sans-serif'}}>I don&apos;t want access</div>
+                                    </div>
                                 </div>
                             </div>
 

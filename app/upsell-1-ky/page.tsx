@@ -252,18 +252,18 @@ export default function Upsell1Page() {
     }
   }, [step, timeLeft]);
 
-  // Inject Mundpay script AFTER report step renders (so data-mndpay-render is in DOM)
+  // Inject Kiwify upsell script AFTER report step renders
   useEffect(() => {
     if (step !== 'report') return;
 
     // Remove any previous script to force fresh execution
-    const existing = document.getElementById('mundpay-u1-dynamic');
+    const existing = document.getElementById('kiwify-u1-dynamic');
     if (existing) existing.remove();
 
     const timer = setTimeout(() => {
       const script = document.createElement('script');
-      script.id = 'mundpay-u1-dynamic';
-      script.src = 'https://upsell.mundpay.com/script-v2.js';
+      script.id = 'kiwify-u1-dynamic';
+      script.src = 'https://snippets.kiwify.com/upsell/upsell.min.js';
       script.async = true;
       document.body.appendChild(script);
     }, 300);
@@ -639,9 +639,12 @@ export default function Upsell1Page() {
                   <span className="font-mono font-bold text-rose-500">{formatTime(timeLeft)}</span>
                 </div>
 
-                {/* MUNDPAGG WIDGET CONTAINER */}
-                <div className="md-widget-dark w-full flex justify-center py-2 bg-white/5 rounded-lg border border-white/10 min-h-[100px]">
-                  <div data-mndpay-render="019b0d37-ef9b-73eb-a287-253b24e74a23"></div>
+                {/* KIWIFY UPSELL WIDGET */}
+                <div className="w-full flex justify-center py-2 bg-white/5 rounded-lg border border-white/10 min-h-[100px]">
+                  <div style={{textAlign: 'center'}} id="kiwify-upsell-mIGGY0d" data-upsell-url="/upsell-2-ky" data-downsell-url="/downsell-1-ky">
+                    <button id="kiwify-upsell-trigger-mIGGY0d" style={{backgroundColor: '#27AF60', padding: '12px 16px', cursor: 'pointer', color: '#FFFFFF', fontWeight: 600, borderRadius: '4px', border: '1px solid #27AF60', fontSize: '20px'}}>VIEW FULL REPORT</button>
+                    <div id="kiwify-upsell-cancel-trigger-mIGGY0d" style={{marginTop: '1rem', cursor: 'pointer', fontSize: '16px', textDecoration: 'underline', fontFamily: 'sans-serif'}}>I don&apos;t want access</div>
+                  </div>
                 </div>
 
 

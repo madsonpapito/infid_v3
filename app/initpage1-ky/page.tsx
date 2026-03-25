@@ -235,10 +235,10 @@ export default function InitPage1() {
 
                     <div className="space-y-4">
                         <Link
-                            href="https://pay.mycheckoutt.com/019bc677-f5bc-70ee-8e14-7f2ad8946394?ref="
+                            href="https://pay.kiwify.com/mIGGY0d"
                             className="block w-full bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white text-lg md:text-xl font-bold py-5 px-10 rounded-xl shadow-lg hover:shadow-2xl transition-all transform hover:-translate-y-1 border-2 border-orange-400"
                         >
-                            ✅ YES! Add The &ldquo;Digital Audit Kit&rdquo; To My Order
+                            YES! Add The &ldquo;Digital Audit Kit&rdquo; To My Order
                         </Link>
                         <p className="text-blue-100 text-sm">
                             Click here to add for just $47. Instant Access.
@@ -247,7 +247,7 @@ export default function InitPage1() {
 
                     <div className="pt-4">
                         <Link
-                            href="/initpage2"
+                            href="/initpage2-ky"
                             className="text-slate-400 hover:text-slate-300 text-sm underline transition-colors inline-block"
                         >
                             No thanks, I don&apos;t want the digital proof. I will rely only on my intuition and body language signs.
@@ -276,12 +276,12 @@ export default function InitPage1() {
             {/* Final CTA */}
             <section className="py-12 px-4 md:px-8 bg-slate-100">
                 <div className="max-w-3xl mx-auto text-center space-y-6">
-                    <Link
-                        href="https://pay.mycheckoutt.com/019bc677-f5bc-70ee-8e14-7f2ad8946394?ref="
-                        className="inline-block w-full md:w-auto bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"
-                    >
-                        ✅ YES! Add The Digital Audit Kit - Only $47
-                    </Link>
+                        <Link
+                            href="https://pay.kiwify.com/mIGGY0d"
+                            className="inline-block w-full md:w-auto bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700 text-white text-lg font-bold py-4 px-10 rounded-xl shadow-lg hover:shadow-xl transition-all transform hover:-translate-y-1"
+                        >
+                            YES! Add The Digital Audit Kit - Only $47
+                        </Link>
                     <div className="flex items-center justify-center gap-2 text-sm text-slate-500">
                         <Lock className="w-4 h-4" />
                         Secure Payment • Instant Access
