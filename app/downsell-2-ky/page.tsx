@@ -126,14 +126,17 @@ export default function Downsell2Page() {
                         <p className="text-lg font-mono font-bold text-rose-500">{formatTime(timeLeft)}</p>
                     </div>
 
-                    {/* MUNDPAGG */}
+                    {/* KIWIFY UPSELL WIDGET */}
                     <div className="w-full bg-white/5 rounded-lg border border-white/10 flex justify-center py-2 min-h-[100px]">
-                        <div data-mndpay-render="019b0d46-7198-7045-9d70-48635c69ed3a"></div>
+                        <div style={{textAlign: 'center'}} id="kiwify-upsell-xSf8O5f" data-upsell-url="" data-downsell-url="">
+                            <button id="kiwify-upsell-trigger-xSf8O5f" style={{backgroundColor: '#27AF60', padding: '12px 16px', cursor: 'pointer', color: '#FFFFFF', fontWeight: 600, borderRadius: '4px', border: '1px solid #27AF60', fontSize: '20px'}}>VIEW FULL REPORT</button>
+                            <div id="kiwify-upsell-cancel-trigger-xSf8O5f" style={{marginTop: '1rem', cursor: 'pointer', fontSize: '16px', textDecoration: 'underline', fontFamily: 'sans-serif'}}>I don&apos;t want access</div>
+                        </div>
                     </div>
 
                     <Script
-                        id="mundpay-script-d2"
-                        src="https://upsell.mundpay.com/script-v2.js"
+                        id="kiwify-script-d2"
+                        src="https://snippets.kiwify.com/upsell/upsell.min.js"
                         strategy="lazyOnload"
                     />
                 </div>
